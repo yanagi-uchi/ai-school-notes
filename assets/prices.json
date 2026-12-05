@@ -17,8 +17,8 @@
   "conditions": "契約期間1年間（自動更新）、クレジットカード払いのみ。途中解約は所定の中途解約手数料（金額は公式ページに記載なし）。外部AIツールの利用料は別",
   "campaign": null,
   "source_url": "https://shift-ai.co.jp/faq/faq_008/",
-  "checked_at": "2026-12-05T00:01:09+09:00",
-  "valid_until": "2026-12-19"
+  "checked_at": "2026-12-06T00:01:26+09:00",
+  "valid_until": "2026-12-20"
  },
  {
   "id": "shiftai-yearly",
@@ -38,8 +38,8 @@
   "conditions": "年間一括払い。入会日から8日以内の連絡で全額返金。途中解約は所定の中途解約手数料。外部AIツールの利用料は別",
   "campaign": null,
   "source_url": "https://shift-ai.co.jp/faq/faq_008/",
-  "checked_at": "2026-12-05T00:01:09+09:00",
-  "valid_until": "2026-12-19"
+  "checked_at": "2026-12-06T00:01:26+09:00",
+  "valid_until": "2026-12-20"
  },
  {
   "id": "digihack-mini",
@@ -59,8 +59,8 @@
   "conditions": "一括払いの価格（分割払いあり）。入会金の記載なし。プランの違いは専属コーチの伴走期間",
   "campaign": null,
   "source_url": "https://digital-hacks.jp/ai",
-  "checked_at": "2026-12-05T00:01:09+09:00",
-  "valid_until": "2026-12-19"
+  "checked_at": "2026-12-06T00:01:26+09:00",
+  "valid_until": "2026-12-20"
  },
  {
   "id": "digihack-pro",
@@ -80,8 +80,8 @@
   "conditions": "一括払いの通常価格（分割払いあり）。公式ページに「今なら5万円割引」の表示があるが期限を確認できないため、割引前の価格を載せている。入会金の記載なし",
   "campaign": null,
   "source_url": "https://digital-hacks.jp/ai",
-  "checked_at": "2026-12-05T00:01:09+09:00",
-  "valid_until": "2026-12-19"
+  "checked_at": "2026-12-06T00:01:26+09:00",
+  "valid_until": "2026-12-20"
  },
  {
   "id": "digihack-commit",
@@ -101,7 +101,7 @@
   "conditions": "一括払いの通常価格（分割払いあり）。公式ページに「今なら5万円割引」の表示があるが期限を確認できないため、割引前の価格を載せている。入会金の記載なし",
   "campaign": null,
   "source_url": "https://digital-hacks.jp/ai",
-  "checked_at": "2026-12-05T00:01:09+09:00",
-  "valid_until": "2026-12-19"
+  "checked_at": "2026-12-06T00:01:26+09:00",
+  "valid_until": "2026-12-20"
  }
 ]

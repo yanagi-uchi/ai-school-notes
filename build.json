@@ -91,25 +91,25 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "8579bf7667bf1795",
+ "build_id": "1702decd6eea3cec",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "404.html": "01a0ebd76483cba3370f6b92b3832981cb2148a2929b5b84da026036d0e98983",
-  "a/ai-school-total-cost/index.html": "6f575b7894f68290cb53d6c38c9af473b28a9fc2e9a10085be960fd3d99e9130",
-  "about/index.html": "99ef9135419ca5c9e3b9b2ab3536eb31a0f48e55b5f1d6412a7a5d41f67d0a0b",
-  "ad-policy/index.html": "a232d797d04b1aa81a85741e85ac7fe8b121b54c7bac4fc655ff48b3eba0b297",
+  "404.html": "c88351a9937827a725e7d3648dc52cec297aaf8bd56ff61b17061184f14e0d1e",
+  "a/ai-school-total-cost/index.html": "7b806c358fc3748483f8deef753de7414510a55d90cad373003325abb115abbb",
+  "about/index.html": "fec755a752871d232ec91f79414aa9372c388ebda8d4fe006d3e5f6de36cab92",
+  "ad-policy/index.html": "3f3586aa4ede03b656a53f5c3b564ff2b702b7a19776c9a288a57eba36905a98",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "92081450f5fd35c9488111d23e3a6a57902fb15edd41060a6bc42a11f12ac735",
+  "assets/prices.json": "090e5cd739b0bf7851f11c18fe9c66aaeb6e9db4c2b044a30118491ad08b9c3b",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/school-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "735d99d0619cc84ef772a754caeac629deee6ff3df1bc9f4fd3bd027097624f5",
-  "index.html": "c7813a7567beb9ff69fc751deea87533f272d1645f98ac53f8eadea34df541a5",
-  "privacy/index.html": "28a7153e6ab9f43b1d130bff1be07d641bb38328ec210ed3dc6e46cf805e7789",
+  "changelog/index.html": "d5ca3acbe3aefb7e2c66ffc67f8ce7d08090034f3417afd8edc11ad465942eb3",
+  "index.html": "46754c698dd65090e0d985e23decc5f6029926fd0417b823b6c0d84b7ad24912",
+  "privacy/index.html": "a62c2900ae49e679aa6923fe90c1f76cea75f31eae6bc0aec22562689dd7135e",
   "robots.txt": "2078def31cb81a186e6bc5256393089b3df1d3a1707fc232995d1333f0a55b9d",
   "sitemap.xml": "f6728bf2fc9db97021dca2f0cf5d3b5d4ebd2cc7ea2ed4e30bb6be2ac56c3938",
-  "tools/school-cost/index.html": "43514a6ec9b0ee3de73e9722c70092ca686eaeeeec895a972a97cf2d3e5792b7"
+  "tools/school-cost/index.html": "222d3def6ee3423a4c938b2b1480e8cb41962ea2317da8586477601931856f48"
  },
  "prices": {
   "current": [
@@ -120,7 +120,7 @@
    "shiftai-yearly"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-19"
+  "next_expiry": "2026-12-20"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "aischool",
