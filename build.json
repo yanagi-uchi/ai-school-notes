@@ -147,17 +147,17 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "c520ec641a8c83ff",
+ "build_id": "a530bd2ec60160a4",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "9ecebd4394abbab24a09e1fdbb49e9b5b4b60a9e49db2c0cbe4793cfd079e5ca",
-  "a/ai-school-total-cost/index.html": "9ebe4e37ecaff25cdc6e9ab25dc4093fe6090aa9c543f82ab9360484ad4ea3f0",
-  "a/coach-period-vs-price/index.html": "bd9458bff38bc6dc0d718757c607b154fbd3d7aa5ab1a037da848537ce078c9e",
+  "a/ai-school-total-cost/index.html": "ca162f52ec571886509eb7614122a77b0dfab0ff96980d29abbe7bdad4beb5e1",
+  "a/coach-period-vs-price/index.html": "a222f56b7fb1dc37faeb8f195a4e40d440841e560675ffbf664e8dfbfd487310",
   "about/index.html": "f2544bc71335a7e213cc77a5b4339fe9a3f0fd6640bffcecb4a4369b03bf8182",
   "ad-policy/index.html": "8b51ad7dd6e3111b68b95998c8e7e6fa0ab143cdb40ad33efcc8050654f725d1",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "2385e223f9b04f4e45e51629b07d88d17fe65c5c7c1e926e150d522a9e1a96e4",
+  "assets/prices.json": "4749f361e44932fad02478de61606805c4d49e9f6a34422f8fc8f03c5bc9c1c2",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/school-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -166,7 +166,7 @@
   "privacy/index.html": "aef21dfc6e4f698b44f2fca89807efe82fa2cd7e4755bd7a9124067f753ba164",
   "robots.txt": "2078def31cb81a186e6bc5256393089b3df1d3a1707fc232995d1333f0a55b9d",
   "sitemap.xml": "b12ea0586623b0108aca703ec2710529c4f18ad95951999d5f8eea480c84cb5c",
-  "tools/school-cost/index.html": "7ad2e40f3af70c8590573be58c9077f091cee2ab952a6069d1e6f708b62c0f7c"
+  "tools/school-cost/index.html": "d31a438664dbf5944d4090b332030a68f02fc720a4fb640d607f90f071f36689"
  },
  "prices": {
   "current": [
@@ -177,7 +177,7 @@
    "shiftai-yearly"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-23"
+  "next_expiry": "2026-12-24"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "aischool",
