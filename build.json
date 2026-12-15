@@ -245,17 +245,129 @@
     "shiftai-faq"
    ],
    "url_path": "a/reskilling-subsidy-conditions/"
+  },
+  "aischool-004": {
+   "cited": [
+    "mhlw-kyouiku",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-kyouiku",
+    "mhlw-kyouiku",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-kyouiku",
+    "mhlw-kyouiku",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "kikagaku-longterm",
+    "kikagaku-longterm",
+    "digihack-ai",
+    "digihack-ai",
+    "shiftai-faq",
+    "shiftai-faq",
+    "techcamp-top",
+    "techcamp-top",
+    "kikagaku-longterm",
+    "mhlw-senmon-qa",
+    "digihack-ai",
+    "digihack-ai",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-kyouiku",
+    "mhlw-ippan-qa",
+    "mhlw-kyouiku",
+    "mhlw-senmon-qa",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "mhlw-senmon-qa",
+    "mhlw-kyouiku",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "kikagaku-longterm",
+    "digihack-ai",
+    "shiftai-faq",
+    "techcamp-top"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "kikagaku-longterm",
+     "NONE"
+    ],
+    [
+     "digihack-ai",
+     "NONE"
+    ],
+    [
+     "shift-ai",
+     "NONE"
+    ],
+    [
+     "techcamp",
+     "NONE"
+    ],
+    [
+     "kikagaku-longterm",
+     "NONE"
+    ],
+    [
+     "digihack-ai",
+     "NONE"
+    ],
+    [
+     "shift-ai",
+     "NONE"
+    ],
+    [
+     "techcamp",
+     "NONE"
+    ]
+   ],
+   "path": "a/ai-certification-cost-subsidy/index.html",
+   "sources": [
+    "mhlw-kyouiku",
+    "mhlw-ippan-qa",
+    "mhlw-senmon-qa",
+    "kikagaku-longterm",
+    "digihack-ai",
+    "shiftai-faq",
+    "techcamp-top"
+   ],
+   "url_path": "a/ai-certification-cost-subsidy/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "d7e186e9b09f069a",
+ "build_id": "95f34e2037d40288",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "9ecebd4394abbab24a09e1fdbb49e9b5b4b60a9e49db2c0cbe4793cfd079e5ca",
-  "a/ai-school-total-cost/index.html": "ef20de807a5251044bae5ee640e1dd7f307685f6e718fe0bfd8dd135ea710325",
-  "a/coach-period-vs-price/index.html": "730ea5a9f156a234a9b6b67442c4374a4d15da0ad51b5da31db1fce53f5b37c0",
-  "a/reskilling-subsidy-conditions/index.html": "63bb532aab602fe742d28fdf9efacca6aebfd05b49bae59c5430293152f1c069",
+  "a/ai-certification-cost-subsidy/index.html": "705623e1a25a544fd290a8724ba35fbdce55454ce499e41fe4715b869dc02a6e",
+  "a/ai-school-total-cost/index.html": "c56c1093399dde9e84bdd7312255cf03d17da5968adfe086627ace3f0041adfc",
+  "a/coach-period-vs-price/index.html": "cc78adffb58725a7519c719521fab7d35084d8907158ea73f2ac58b28e070810",
+  "a/reskilling-subsidy-conditions/index.html": "47adc0f477e263b69f6f245734b0fd9aa8f6585f40d5269dd17f7957553f3452",
   "about/index.html": "f2544bc71335a7e213cc77a5b4339fe9a3f0fd6640bffcecb4a4369b03bf8182",
   "ad-policy/index.html": "8b51ad7dd6e3111b68b95998c8e7e6fa0ab143cdb40ad33efcc8050654f725d1",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -263,11 +375,11 @@
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/school-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "ea92f4b96b557929d710b4909ff35c682e1798c57b339620d962d693b1531a31",
-  "index.html": "e6417e41e6405f61314380fc7fae796cb66523594d3a77e1814856220b08d685",
+  "changelog/index.html": "c5047ce2831570ab84805f96e882817819c4a47b69770a69c33f7bf1a36198e1",
+  "index.html": "c442987a5ea321916cee4513007285ce74b5c4eabfe870989555842fd7e1e75a",
   "privacy/index.html": "aef21dfc6e4f698b44f2fca89807efe82fa2cd7e4755bd7a9124067f753ba164",
   "robots.txt": "2078def31cb81a186e6bc5256393089b3df1d3a1707fc232995d1333f0a55b9d",
-  "sitemap.xml": "02cb0b754d3fa2e25f82a12ea8183f57f46714d8cf9ce800a8a6b90817cea9ef",
+  "sitemap.xml": "e074e46a356430b38781e0d70cfdf33562e9ed04b459be839b518f8641a34906",
   "tools/school-cost/index.html": "cb14de95e8cc2c3528646ff62e75a059b44a792d8066981d4a9a146bbcf456c2"
  },
  "prices": {
