@@ -356,18 +356,112 @@
     "techcamp-top"
    ],
    "url_path": "a/ai-certification-cost-subsidy/"
+  },
+  "aischool-005": {
+   "cited": [
+    "techcamp-top",
+    "techcamp-expert",
+    "digihack-ai",
+    "shiftai-faq",
+    "kikagaku-longterm",
+    "techcamp-expert",
+    "digihack-ai",
+    "techcamp-expert",
+    "digihack-ai",
+    "shiftai-faq",
+    "kikagaku-longterm",
+    "techcamp-expert",
+    "digihack-ai",
+    "shiftai-faq",
+    "kikagaku-longterm",
+    "techcamp-expert",
+    "kikagaku-longterm",
+    "techcamp-expert",
+    "digihack-ai",
+    "digihack-ai",
+    "techcamp-expert",
+    "digihack-ai",
+    "digihack-ai",
+    "techcamp-expert",
+    "techcamp-expert",
+    "techcamp-expert",
+    "digihack-ai",
+    "digihack-ai",
+    "digihack-tokusho",
+    "shiftai-faq",
+    "shiftai-faq",
+    "digihack-ai",
+    "techcamp-expert",
+    "techcamp-expert",
+    "digihack-tokusho",
+    "shiftai-faq",
+    "digihack-tokusho",
+    "shiftai-faq",
+    "digihack-tokusho",
+    "shiftai-faq",
+    "techcamp-expert",
+    "techcamp-expert",
+    "techcamp-expert",
+    "techcamp-top",
+    "digihack-ai",
+    "digihack-tokusho",
+    "shiftai-faq",
+    "kikagaku-longterm"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "techcamp",
+     "NONE"
+    ],
+    [
+     "kikagaku-longterm",
+     "NONE"
+    ],
+    [
+     "shift-ai",
+     "NONE"
+    ],
+    [
+     "techcamp",
+     "NONE"
+    ],
+    [
+     "digihack-ai",
+     "NONE"
+    ],
+    [
+     "shift-ai",
+     "NONE"
+    ],
+    [
+     "kikagaku-longterm",
+     "NONE"
+    ]
+   ],
+   "path": "a/online-school-study-hours/index.html",
+   "sources": [
+    "techcamp-expert",
+    "techcamp-top",
+    "digihack-ai",
+    "digihack-tokusho",
+    "shiftai-faq",
+    "kikagaku-longterm"
+   ],
+   "url_path": "a/online-school-study-hours/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "d730f0abad46bf07",
+ "build_id": "6b16475d46e62544",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "9ecebd4394abbab24a09e1fdbb49e9b5b4b60a9e49db2c0cbe4793cfd079e5ca",
-  "a/ai-certification-cost-subsidy/index.html": "705623e1a25a544fd290a8724ba35fbdce55454ce499e41fe4715b869dc02a6e",
-  "a/ai-school-total-cost/index.html": "ef6419e63f2ca17262b3a9c08d362437ce494355de7d0769fbf5f20d858a2048",
-  "a/coach-period-vs-price/index.html": "ca9530cf63e32f0963d059c5462125c2a3115ffa915e82158ea2a24e13bc9c07",
-  "a/reskilling-subsidy-conditions/index.html": "47adc0f477e263b69f6f245734b0fd9aa8f6585f40d5269dd17f7957553f3452",
+  "a/ai-certification-cost-subsidy/index.html": "a0741499e9bdb91b17f5f63a6c8c7b1c012bd69c358077250f6b3fae5b55382a",
+  "a/ai-school-total-cost/index.html": "546b4a093212ae1e4a670cd2e1200dedb2f875132e76473fa3aa124b8123e7be",
+  "a/coach-period-vs-price/index.html": "cb3eff43e62bc66316bf9bcab42bfaceda5d67475541bf8fd50d40e2cd7ba33c",
+  "a/online-school-study-hours/index.html": "7da4b1c1988594a2fb9d0dc7eb22bd9db7c7ed436c02447810f078e469ad7dac",
+  "a/reskilling-subsidy-conditions/index.html": "c4f6072923d91d887a7dafe114fca4998b794cd55142f1052e7ba6d9e278c6e2",
   "about/index.html": "f2544bc71335a7e213cc77a5b4339fe9a3f0fd6640bffcecb4a4369b03bf8182",
   "ad-policy/index.html": "8b51ad7dd6e3111b68b95998c8e7e6fa0ab143cdb40ad33efcc8050654f725d1",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -375,11 +469,11 @@
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/school-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "c5047ce2831570ab84805f96e882817819c4a47b69770a69c33f7bf1a36198e1",
-  "index.html": "c442987a5ea321916cee4513007285ce74b5c4eabfe870989555842fd7e1e75a",
+  "changelog/index.html": "d7a98e1b78b5fa9ad9dd255077491da810632ba5aad2552f77596b5ffbd1daaf",
+  "index.html": "77f76ce71820eb8597e296c3d0f4aaa0e4a12f21273b5f9f7c1e00500ab30831",
   "privacy/index.html": "aef21dfc6e4f698b44f2fca89807efe82fa2cd7e4755bd7a9124067f753ba164",
   "robots.txt": "2078def31cb81a186e6bc5256393089b3df1d3a1707fc232995d1333f0a55b9d",
-  "sitemap.xml": "e074e46a356430b38781e0d70cfdf33562e9ed04b459be839b518f8641a34906",
+  "sitemap.xml": "7b7635c39ed7a85e6be378cb17ae6dd274552033f91f026bdc5ac16284a243d6",
   "tools/school-cost/index.html": "a05beff346bdbb5d3f1c858cc46bc4f095259eed47c4408bdee2ed9a954e95e3"
  },
  "prices": {
