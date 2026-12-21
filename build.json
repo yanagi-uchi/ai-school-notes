@@ -679,7 +679,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "70f98ccf267f1504",
+ "build_id": "e1aad0bdb13f23b0",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -703,7 +703,7 @@
   "privacy/index.html": "aef21dfc6e4f698b44f2fca89807efe82fa2cd7e4755bd7a9124067f753ba164",
   "robots.txt": "2078def31cb81a186e6bc5256393089b3df1d3a1707fc232995d1333f0a55b9d",
   "sitemap.xml": "4e8d1f25ff9334a66ce676b7bc96abbc407d62f71652ef51a62eae8e99ab1040",
-  "tools/school-cost/index.html": "5aa360c0fab72fc692b24d2979dbcb675e12e4e476a7f125b81202900aa9212d"
+  "tools/school-cost/index.html": "db043aaf6607b44fcac5301ec100fe04b480f0394820dedbba296e72bbfee917"
  },
  "prices": {
   "current": [
