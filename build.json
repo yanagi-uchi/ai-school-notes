@@ -676,10 +676,89 @@
     "techcamp-top"
    ],
    "url_path": "a/ai-certification-subsidy-order-3years/"
+  },
+  "aischool-008": {
+   "cited": [
+    "ipa-ai-tips",
+    "ipa-ai-tips",
+    "ipa-ai-tips",
+    "ipa-ai-tips",
+    "ipa-ai-tips",
+    "ipa-ai-tips",
+    "ipa-genai-sample",
+    "ip-range",
+    "ip-questions",
+    "ip-questions",
+    "ipa-faq",
+    "ip-range",
+    "ip-range",
+    "ip-range",
+    "ip-range",
+    "ipa-2027",
+    "ipa-cbt",
+    "ipa-cbt",
+    "ipa-cbt",
+    "ipa-2027",
+    "ipa-cbt",
+    "ipa-2027",
+    "ipa-sample-pdf",
+    "ipa-sample",
+    "ipa-2027",
+    "ipa-syllabus",
+    "ipa-syllabus",
+    "ipa-ai-tips",
+    "ipa-ai-tips",
+    "ip-questions",
+    "ipa-faq",
+    "digihack-ai",
+    "shiftai-faq",
+    "digihack-ai",
+    "shiftai-faq",
+    "ipa-2027",
+    "ipa-ai-tips",
+    "ipa-genai-sample",
+    "ip-range",
+    "ip-questions",
+    "ipa-faq",
+    "ipa-2027",
+    "ipa-cbt",
+    "ipa-sample",
+    "ipa-sample-pdf",
+    "ipa-syllabus",
+    "digihack-ai",
+    "shiftai-faq"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "digihack-ai",
+     "NONE"
+    ],
+    [
+     "shift-ai",
+     "NONE"
+    ]
+   ],
+   "path": "a/ai-study-tools-certification-past-exam-hours/index.html",
+   "sources": [
+    "ipa-ai-tips",
+    "ipa-genai-sample",
+    "ip-range",
+    "ip-questions",
+    "ipa-faq",
+    "ipa-2027",
+    "ipa-cbt",
+    "ipa-sample",
+    "ipa-sample-pdf",
+    "ipa-syllabus",
+    "digihack-ai",
+    "shiftai-faq"
+   ],
+   "url_path": "a/ai-study-tools-certification-past-exam-hours/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "aa64e2c9e83ff73c",
+ "build_id": "6a84f71b6618f08a",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -687,6 +766,7 @@
   "a/ai-certification-cost-subsidy/index.html": "5321641f60dfc36e3b275b8203c5aaf059c3182d677a18c146d685c23087be94",
   "a/ai-certification-subsidy-order-3years/index.html": "96a1b1f362b2dbd8f6c31e2c7c9b044ebf08cad4abf738dbab08b516c3a8b2a1",
   "a/ai-school-total-cost/index.html": "3923579e84d50bd165ad6e440a2a2beb05ab8c82f2e1e943e877deda68533c15",
+  "a/ai-study-tools-certification-past-exam-hours/index.html": "00fa806128504a7dc08058a5e2c62747ea35d28cd65c20030e782d79e86289a3",
   "a/coach-period-vs-price/index.html": "b0bd4bd2886161bf7b80458027642c631d0ad30d83b7ce3272681c923a2538df",
   "a/online-school-study-hours/index.html": "adb374cd591bd9311fb8a3524f1f0d5f0fbb5fef0a0a89a143a4e4fa0bb0f051",
   "a/programming-school-comparison-table/index.html": "8ef42a7b29f167f53da79fd49431f8799231b3252d34047aab8e5f74523b3ed2",
@@ -698,12 +778,12 @@
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/school-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "5c5bfabe8fa18e98d1ee655bcfcb96354e7fa94446ea1bffcc18a931dd487444",
-  "index.html": "d4e611a0b5b0fb18c0e39ebb3ea7c23ed2883724e57408c1c6e12dc761814b82",
+  "changelog/index.html": "c85035bc0c2aed55bc2dd05076bb14a99b78300480da503d589f0ba23968372a",
+  "index.html": "d8dc430f54350e03b3f70605ba60610ce5df43d7d58eb9968254e73c630e9f2c",
   "privacy/index.html": "aef21dfc6e4f698b44f2fca89807efe82fa2cd7e4755bd7a9124067f753ba164",
   "robots.txt": "2078def31cb81a186e6bc5256393089b3df1d3a1707fc232995d1333f0a55b9d",
-  "sitemap.xml": "4e8d1f25ff9334a66ce676b7bc96abbc407d62f71652ef51a62eae8e99ab1040",
-  "tools/school-cost/index.html": "c2c946cff4cd8f7534f30fc477626df8cefe57c24cec682fbdf12b86f5363394"
+  "sitemap.xml": "d8f9723c9e02044122fde5d9d89977f9d20081991021ed510e30d923b6dc3e78",
+  "tools/school-cost/index.html": "e0969cf4e4962a6b4ea32a395caee6ec8ce4a254af32b052789a7d4262a1c2ff"
  },
  "prices": {
   "current": [
