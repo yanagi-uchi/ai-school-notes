@@ -758,7 +758,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "2b74373991ad78d6",
+ "build_id": "3b43f064bb130af4",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -775,9 +775,9 @@
   "ad-policy/index.html": "8b51ad7dd6e3111b68b95998c8e7e6fa0ab143cdb40ad33efcc8050654f725d1",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/prices.json": "f8066b5a72a54518c51e04e035fe08c3f9b28c02ed73955633c041c49d42bc9b",
-  "assets/style.css": "14bebb19bc33b96aad0b9a4cc7c419faaffb6232bec2120c353e664e56e4bbed",
-  "assets/t.js": "44129bf950c13b764e6a06b8af228e9916c7dbf59b4f7bf95144af752b2002b6",
-  "assets/tools/school-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
+  "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
+  "assets/t.js": "bbb9b3dc1ad91f5e94719cbbaad4611cd262d2873c26f0f8d92309b2689b3f23",
+  "assets/tools/school-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
   "changelog/index.html": "c85035bc0c2aed55bc2dd05076bb14a99b78300480da503d589f0ba23968372a",
   "index.html": "d8dc430f54350e03b3f70605ba60610ce5df43d7d58eb9968254e73c630e9f2c",
   "privacy/index.html": "aef21dfc6e4f698b44f2fca89807efe82fa2cd7e4755bd7a9124067f753ba164",
