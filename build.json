@@ -876,25 +876,25 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "4ff39c8be40ca029",
+ "build_id": "77831be33bd15963",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "9ecebd4394abbab24a09e1fdbb49e9b5b4b60a9e49db2c0cbe4793cfd079e5ca",
   "a/ai-certification-cost-subsidy/index.html": "5321641f60dfc36e3b275b8203c5aaf059c3182d677a18c146d685c23087be94",
-  "a/ai-certification-subsidy-order-3years/index.html": "85eb6b2b227a607228d387c13b4e04e6f2d750142b7ad8b784b244668d683fd5",
-  "a/ai-school-total-cost/index.html": "9c019c35e1eee0e297fd70f23fb3557d8b23f006770b812d9e5adf71b85f62e4",
-  "a/ai-study-tools-certification-past-exam-hours/index.html": "ff8334d7dcdf0d50230f47b2e4710a638812d8d1634f51ccf8ec48ae9b88049b",
-  "a/coach-period-vs-price/index.html": "abf88ca376ef2d8ceff9b852fb0e657fdb6e23755a75439bcd8fd63cda30add3",
+  "a/ai-certification-subsidy-order-3years/index.html": "8007c6487a87046b439b1157c11cb0b3fab130c84455adb889f7dfc162faeda3",
+  "a/ai-school-total-cost/index.html": "35e5a044eb6f8c10716a25fcd5e991141bcca3dc9885b9d0a44ac26c6fa177e1",
+  "a/ai-study-tools-certification-past-exam-hours/index.html": "bf22d35ae088cc77991fa2d7033a58300eb1209b7d3c02ebde145829f9f42d72",
+  "a/coach-period-vs-price/index.html": "81599fd7ecdec5e1c4b505bf6bbd99b9c26a4fafa9e8eb50c0f46e38191103fe",
   "a/g-kentei-free-study-sites-hours/index.html": "b79919c96e35e0792bb1c4f159b306293817a0b179afe4018156d27a72a7406c",
-  "a/online-school-study-hours/index.html": "cd08d14c26dcfb2ef5edf735e0a7d7e881f0c926127f15259e63e064ba809809",
-  "a/programming-school-comparison-table/index.html": "751d09b153c9863c3a614996ce46d9d224c9da3a20b1427bf6dca64a4d3a342f",
+  "a/online-school-study-hours/index.html": "5752e154b45ddb4b8d864c8099a166879cfffcb74a71e8816e82b7a4ae80c586",
+  "a/programming-school-comparison-table/index.html": "ddd2f9d9ca1d37d676a5076712513826e44529458ea89d7864d02a529e6d9214",
   "a/reskilling-subsidy-conditions/index.html": "a67c6853d822d4a785177ab4ddf53f96ffee36cd9d5bb2cc5100a748112969e4",
-  "a/seinu-school-price-check/index.html": "10f02ef0de6aa8f1fa452cbbb16b03a3ac89d5f7c6b75a295915a08f57b13b0c",
+  "a/seinu-school-price-check/index.html": "9abf0dafdef1c1e66df32a9067913382bb7c75802c52f204d03402de979c73d3",
   "about/index.html": "f2544bc71335a7e213cc77a5b4339fe9a3f0fd6640bffcecb4a4369b03bf8182",
   "ad-policy/index.html": "9d72785424d87f23d20f24a341f8bd1f937eb9434a8f1cdfe84d7a41ce74f3bc",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "38377ebb87620a42e7c0b900572b73c1cd241ee47b089207c0b2ea4c36bcb528",
+  "assets/prices.json": "c062fca24c799fe65277ed20c40ffa7e9854233eab62d0cf26f72abf87634e61",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/school-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
@@ -903,7 +903,7 @@
   "privacy/index.html": "aef21dfc6e4f698b44f2fca89807efe82fa2cd7e4755bd7a9124067f753ba164",
   "robots.txt": "2078def31cb81a186e6bc5256393089b3df1d3a1707fc232995d1333f0a55b9d",
   "sitemap.xml": "6751a340d376852456598e3b587ffba5904bb3048fc4957e72f55b59dd7c5254",
-  "tools/school-cost/index.html": "c34a3b2da85b343f03f67972c7ee7f8a4e646b880e9e8ebfe45055cb6608a4f5"
+  "tools/school-cost/index.html": "ef2b2ea4bcda5c656cf9675a0c294dfaa0cf4d50dcad889f08917845dd26b3f8"
  },
  "prices": {
   "current": [
@@ -914,7 +914,7 @@
    "shiftai-yearly"
   ],
   "hidden": [],
-  "next_expiry": "2027-01-11"
+  "next_expiry": "2027-01-12"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "aischool",
