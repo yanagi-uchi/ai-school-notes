@@ -876,12 +876,12 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/ai-school-notes",
- "build_id": "77831be33bd15963",
+ "build_id": "4b1f4292511501c9",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "9ecebd4394abbab24a09e1fdbb49e9b5b4b60a9e49db2c0cbe4793cfd079e5ca",
-  "a/ai-certification-cost-subsidy/index.html": "5321641f60dfc36e3b275b8203c5aaf059c3182d677a18c146d685c23087be94",
+  "a/ai-certification-cost-subsidy/index.html": "dc8215c641b3b463915cbfd8a07cfa03ac141a646c2f38c3d969f5108a92521b",
   "a/ai-certification-subsidy-order-3years/index.html": "8007c6487a87046b439b1157c11cb0b3fab130c84455adb889f7dfc162faeda3",
   "a/ai-school-total-cost/index.html": "35e5a044eb6f8c10716a25fcd5e991141bcca3dc9885b9d0a44ac26c6fa177e1",
   "a/ai-study-tools-certification-past-exam-hours/index.html": "bf22d35ae088cc77991fa2d7033a58300eb1209b7d3c02ebde145829f9f42d72",
